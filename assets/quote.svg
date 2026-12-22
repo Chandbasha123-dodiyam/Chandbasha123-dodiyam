@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-labelledby="quote-title quote-desc">
+  <title id="quote-title">Developer Philosophy</title>
+  <desc id="quote-desc">Transforming data into intelligence, and intelligence into impact. — Chandbasha Dodiyam</desc>
+
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="50%" stop-color="#080D16"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <radialGradient id="qGlowLeft" cx="14%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="qGlowRight" cx="86%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="qBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A855F7;#22D3EE" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#22D3EE;#A855F7" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="qLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE"/>
+      <stop offset="65%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="qTextAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <filter id="qSoftGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="qClip">
+      <rect x="6" y="6" width="1188" height="173" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .q-ui { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+    .q-mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+    .q-pulse { animation: qBreathe 4s ease-in-out infinite; }
+    @keyframes qBreathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+  </style>
+
+  <g clip-path="url(#qClip)">
+    <rect x="6" y="6" width="1188" height="173" rx="14" fill="url(#qBg)"/>
+    <rect x="6" y="6" width="1188" height="173" fill="url(#qGlowLeft)"/>
+    <rect x="6" y="6" width="1188" height="173" fill="url(#qGlowRight)"/>
+
+    <!-- Subtle Flanking Neural Edges -->
+    <g fill="none" stroke-width="1" opacity="0.28">
+      <path d="M 0 54 L 84 54 L 124 92 L 178 92" stroke="#22D3EE"/>
+      <path d="M 0 132 L 72 132 L 124 92" stroke="#22D3EE"/>
+      <circle cx="124" cy="92" r="3.5" fill="#080D16" stroke="#22D3EE" class="q-pulse"/>
+      <circle cx="178" cy="92" r="2.5" fill="#22D3EE" class="q-pulse"/>
+
+      <path d="M 1200 54 L 1116 54 L 1076 92 L 1022 92" stroke="#A855F7"/>
+      <path d="M 1200 132 L 1128 132 L 1076 92" stroke="#A855F7"/>
+      <circle cx="1076" cy="92" r="3.5" fill="#080D16" stroke="#A855F7" class="q-pulse"/>
+      <circle cx="1022" cy="92" r="2.5" fill="#A855F7" class="q-pulse"/>
+    </g>
+
+    <!-- Stylized Quote Marks -->
+    <text x="206" y="96" class="q-ui" font-size="78" font-weight="800" fill="#22D3EE" opacity="0.22">“</text>
+    <text x="954" y="138" class="q-ui" font-size="78" font-weight="800" fill="#A855F7" opacity="0.22">”</text>
+
+    <!-- Label -->
+    <text x="600" y="42" text-anchor="middle" class="q-mono" font-size="10.5" font-weight="600" fill="#67E8F9" letter-spacing="3">// DEVELOPER PHILOSOPHY</text>
+
+    <!-- Main Quote -->
+    <text x="600" y="88" text-anchor="middle" class="q-ui" font-size="27" font-weight="600" fill="#F8FAFC" letter-spacing="0.5">
+      Transforming data into <tspan fill="url(#qTextAccent)" font-weight="700">intelligence</tspan>,
+    </text>
+    <text x="600" y="124" text-anchor="middle" class="q-ui" font-size="27" font-weight="600" fill="#F8FAFC" letter-spacing="0.5">
+      and intelligence into <tspan fill="url(#qTextAccent)" font-weight="700">impact</tspan>.
+    </text>
+
+    <!-- Accent Underline & Signature -->
+    <line x1="420" y1="143" x2="780" y2="143" stroke="url(#qLine)" stroke-width="1.4"/>
+    <circle cx="600" cy="143" r="2.8" fill="#22D3EE" filter="url(#qSoftGlow)" class="q-pulse"/>
+    <text x="600" y="164" text-anchor="middle" class="q-mono" font-size="10.5" fill="#94A3B8" letter-spacing="2.4">— CHANDBASHA DODIYAM</text>
+  </g>
+
+  <rect x="6" y="6" width="1188" height="173" rx="14" fill="none" stroke="url(#qBorder)" stroke-width="1.3" stroke-opacity="0.55"/>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M 16 32 L 16 16 L 32 16" stroke="#22D3EE"/>
+    <path d="M 1184 32 L 1184 16 L 1168 16" stroke="#A855F7"/>
+    <path d="M 16 153 L 16 169 L 32 169" stroke="#A855F7"/>
+    <path d="M 1184 153 L 1184 169 L 1168 169" stroke="#22D3EE"/>
+  </g>
+</svg>

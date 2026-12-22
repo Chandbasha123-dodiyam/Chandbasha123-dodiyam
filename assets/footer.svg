@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Portfolio Footer — Chandbasha Dodiyam</title>
+  <desc id="footer-desc">Futuristic wave footer featuring CODE, LEARN, INNOVATE, REPEAT motto.</desc>
+
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#080D16"/>
+      <stop offset="100%" stop-color="#05080F"/>
+    </linearGradient>
+
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="fRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE"/>
+      <stop offset="70%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="fText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <filter id="fGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="fClip">
+      <rect x="6" y="6" width="1188" height="148" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .f-ui { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+    .f-mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+    .f-pulse { animation: fBreathe 3.2s ease-in-out infinite; }
+    .f-pulse-d { animation: fBreathe 3.2s ease-in-out infinite; animation-delay: -1.6s; }
+    .f-flow {
+      stroke-dasharray: 56 260;
+      animation: fDash 7s linear infinite;
+    }
+    @keyframes fBreathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes fDash {
+      from { stroke-dashoffset: 316; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="6" y="6" width="1188" height="148" rx="14" fill="url(#fBg)"/>
+
+    <!-- Top Animated Gradient Accent Rail -->
+    <rect x="6" y="6" width="1188" height="2" fill="url(#fRail)"/>
+
+    <!-- Layered Cyber Waves -->
+    <path d="M 0 112 C 180 74, 340 138, 600 98 C 860 58, 1020 132, 1200 94 L 1200 160 L 0 160 Z" fill="url(#fWave2)">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite"
+        values="M 0 112 C 180 74, 340 138, 600 98 C 860 58, 1020 132, 1200 94 L 1200 160 L 0 160 Z;
+                M 0 98 C 200 134, 380 70, 600 110 C 820 144, 1020 72, 1200 108 L 1200 160 L 0 160 Z;
+                M 0 112 C 180 74, 340 138, 600 98 C 860 58, 1020 132, 1200 94 L 1200 160 L 0 160 Z"/>
+    </path>
+
+    <path d="M 0 124 C 220 96, 410 144, 620 116 C 830 88, 1000 140, 1200 114 L 1200 160 L 0 160 Z" fill="url(#fWave1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M 0 124 C 220 96, 410 144, 620 116 C 830 88, 1000 140, 1200 114 L 1200 160 L 0 160 Z;
+                M 0 114 C 210 142, 420 94, 620 124 C 820 148, 1010 92, 1200 122 L 1200 160 L 0 160 Z;
+                M 0 124 C 220 96, 410 144, 620 116 C 830 88, 1000 140, 1200 114 L 1200 160 L 0 160 Z"/>
+    </path>
+
+    <!-- Glowing Top Contour Line Along Wave -->
+    <path d="M 0 112 C 180 74, 340 138, 600 98 C 860 58, 1020 132, 1200 94" fill="none" stroke="url(#fRail)" stroke-width="1.4" opacity="0.6">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite"
+        values="M 0 112 C 180 74, 340 138, 600 98 C 860 58, 1020 132, 1200 94;
+                M 0 98 C 200 134, 380 70, 600 110 C 820 144, 1020 72, 1200 108;
+                M 0 112 C 180 74, 340 138, 600 98 C 860 58, 1020 132, 1200 94"/>
+    </path>
+
+    <!-- Subtle Flanking Circuit Lines -->
+    <g fill="none" stroke="#1E293B" stroke-width="1.2">
+      <path d="M 44 58 L 164 58 L 188 58"/>
+      <path d="M 1012 58 L 1036 58 L 1156 58"/>
+    </g>
+    <line x1="44" y1="58" x2="188" y2="58" stroke="#22D3EE" stroke-width="1.4" class="f-flow"/>
+    <line x1="1156" y1="58" x2="1012" y2="58" stroke="#A855F7" stroke-width="1.4" class="f-flow"/>
+    <circle cx="188" cy="58" r="2.8" fill="#22D3EE" class="f-pulse" filter="url(#fGlow)"/>
+    <circle cx="1012" cy="58" r="2.8" fill="#A855F7" class="f-pulse-d" filter="url(#fGlow)"/>
+
+    <!-- Main Motto -->
+    <text x="600" y="65" text-anchor="middle" class="f-ui" font-size="22" font-weight="800" fill="url(#fText)" letter-spacing="5.5">
+      CODE<tspan fill="#22D3EE" filter="url(#fGlow)"> • </tspan>LEARN<tspan fill="#A855F7" filter="url(#fGlow)"> • </tspan>INNOVATE<tspan fill="#22D3EE" filter="url(#fGlow)"> • </tspan>REPEAT
+    </text>
+
+    <!-- Subline -->
+    <text x="600" y="132" text-anchor="middle" class="f-mono" font-size="10.5" fill="#CBD5E1" letter-spacing="2">
+      CHANDBASHA DODIYAM  ·  B.TECH CSE – DATA SCIENCE  ·  ANDHRA PRADESH, INDIA
+    </text>
+  </g>
+
+  <rect x="6" y="6" width="1188" height="148" rx="14" fill="none" stroke="url(#fRail)" stroke-width="1.1" stroke-opacity="0.45"/>
+</svg>

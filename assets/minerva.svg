@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="minerva-title minerva-desc">
+  <title id="minerva-title">MINERVA — AI Architecture for Mining Safety</title>
+  <desc id="minerva-desc">Conceptual system visualization showing open-pit and underground mining zones, sensor telemetry nodes, ML hazard prediction pipeline, RBAC/JWT security layer, and illustrative monitoring dashboard preview.</desc>
+
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050911"/>
+      <stop offset="50%" stop-color="#080D16"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <radialGradient id="mGlowCyan" cx="22%" cy="52%" r="40%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mGlowPurple" cx="80%" cy="35%" r="38%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="mBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="rockGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131D2E"/>
+      <stop offset="100%" stop-color="#0A101B"/>
+    </linearGradient>
+
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <filter id="mGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="mGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.55" opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="mClip">
+      <rect x="6" y="6" width="1188" height="468" rx="16"/>
+    </clipPath>
+    <clipPath id="minePanelClip">
+      <rect x="28" y="88" width="510" height="332" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .ui { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+    .stream {
+      stroke-dasharray: 8 10;
+      animation: flowDash 2.6s linear infinite;
+    }
+    .stream-slow {
+      stroke-dasharray: 6 12;
+      animation: flowDash 3.8s linear infinite;
+    }
+    .ping {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: radarPing 2.8s ease-out infinite;
+    }
+    .ping-d1 { animation-delay: -0.9s; }
+    .ping-d2 { animation-delay: -1.8s; }
+    .blink {
+      animation: softBlink 3s ease-in-out infinite;
+    }
+    .wave-shift {
+      animation: wavePulse 4.5s ease-in-out infinite;
+    }
+    @keyframes flowDash {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes radarPing {
+      0% { transform: scale(0.7); opacity: 0.9; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+    @keyframes softBlink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes wavePulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Card Frame -->
+  <g clip-path="url(#mClip)">
+    <rect x="6" y="6" width="1188" height="468" rx="16" fill="url(#mBg)"/>
+    <rect x="6" y="6" width="1188" height="468" fill="url(#mGlowCyan)"/>
+    <rect x="6" y="6" width="1188" height="468" fill="url(#mGlowPurple)"/>
+    <rect x="6" y="6" width="1188" height="468" fill="url(#mGrid)"/>
+
+    <!-- Top Header Bar -->
+    <rect x="6" y="6" width="1188" height="64" fill="#0B111E" fill-opacity="0.92"/>
+    <line x1="6" y1="70" x2="1194" y2="70" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- MINERVA Hexagon Emblem -->
+    <g transform="translate(46,38)">
+      <polygon points="0,-18 15.6,-9 15.6,9 0,18 -15.6,9 -15.6,-9" fill="#080D16" stroke="url(#mBorder)" stroke-width="2" filter="url(#mGlow)"/>
+      <polygon points="0,-9 7.8,-4.5 7.8,4.5 0,9 -7.8,4.5 -7.8,-4.5" fill="none" stroke="#22D3EE" stroke-width="1.2" opacity="0.8"/>
+      <circle cx="0" cy="0" r="3" fill="#22D3EE" class="blink"/>
+    </g>
+
+    <text x="76" y="36" class="ui" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="3.5">MINERVA</text>
+    <text x="76" y="54" class="mono" font-size="10.5" fill="#94A3B8" letter-spacing="1.4">AI ARCHITECTURE FOR REAL-TIME HAZARD PREDICTION &amp; MINING SAFETY</text>
+
+    <!-- Honest Status Badge -->
+    <rect x="944" y="24" width="224" height="28" rx="14" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="964" cy="38" r="3.5" fill="#C084FC" class="blink"/>
+    <text x="976" y="42" class="mono" font-size="10.5" font-weight="600" fill="#E9D5FF" letter-spacing="1">CONCEPT VISUALIZATION</text>
+
+    <!-- ============================================================ -->
+    <!-- PANEL 1: OPEN-PIT & UNDERGROUND MINING TOPOLOGY              -->
+    <!-- ============================================================ -->
+    <rect x="28" y="88" width="510" height="332" rx="12" fill="#0B111E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+    <g clip-path="url(#minePanelClip)">
+      <!-- Panel Header -->
+      <rect x="28" y="88" width="510" height="34" fill="#0F172A" fill-opacity="0.85"/>
+      <line x1="28" y1="122" x2="538" y2="122" stroke="#1E293B" stroke-width="1"/>
+      <text x="44" y="109" class="mono" font-size="11" font-weight="600" fill="#22D3EE" letter-spacing="1.2">01 // MINING ZONES &amp; SENSOR TOPOLOGY</text>
+      <text x="522" y="109" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">SCHEMATIC</text>
+
+      <!-- Surface & Terraced Open-Pit Profile -->
+      <path d="M 28 190 L 76 190 L 106 218 L 138 218 L 166 244 L 222 244 L 250 218 L 284 218 L 312 190 L 538 190 L 538 420 L 28 420 Z" fill="url(#rockGrad)" stroke="#334155" stroke-width="1.4"/>
+
+      <!-- Bench Strata Lines -->
+      <line x1="28" y1="258" x2="538" y2="258" stroke="#1E293B" stroke-width="0.9" stroke-dasharray="4 6"/>
+      <line x1="28" y1="330" x2="538" y2="330" stroke="#1E293B" stroke-width="0.9" stroke-dasharray="4 6"/>
+
+      <!-- Open-Pit Zone Highlight Arc -->
+      <path d="M 80 182 Q 194 128 308 182" fill="none" stroke="#22D3EE" stroke-width="1" stroke-dasharray="3 5" opacity="0.5"/>
+      <text x="194" y="146" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#67E8F9" letter-spacing="1">ZONE A • OPEN-PIT</text>
+
+      <!-- Vertical Underground Access Shaft -->
+      <rect x="378" y="188" width="28" height="172" fill="#060A12" stroke="#475569" stroke-width="1.2"/>
+      <!-- Shaft Headframe -->
+      <path d="M 374 188 L 386 154 L 398 154 L 410 188 M 379 172 L 405 172" fill="none" stroke="#64748B" stroke-width="1.3"/>
+      <circle cx="392" cy="154" r="3" fill="#22D3EE" opacity="0.85"/>
+      <text x="418" y="170" class="mono" font-size="8.5" fill="#94A3B8">ACCESS SHAFT</text>
+
+      <!-- Underground Level 1 Tunnel (Zone B) -->
+      <rect x="116" y="282" width="380" height="28" rx="6" fill="#060A12" stroke="#334155" stroke-width="1.2"/>
+      <!-- Tunnel Ribs -->
+      <g stroke="#1E293B" stroke-width="1.5">
+        <line x1="152" y1="282" x2="152" y2="310"/>
+        <line x1="204" y1="282" x2="204" y2="310"/>
+        <line x1="256" y1="282" x2="256" y2="310"/>
+        <line x1="308" y1="282" x2="308" y2="310"/>
+        <line x1="448" y1="282" x2="448" y2="310"/>
+      </g>
+      <text x="128" y="274" class="mono" font-size="9" fill="#C084FC" letter-spacing="0.8">ZONE B • UNDERGROUND GALLERY</text>
+
+      <!-- Underground Level 2 Tunnel (Zone C) -->
+      <rect x="176" y="346" width="290" height="28" rx="6" fill="#060A12" stroke="#334155" stroke-width="1.2"/>
+      <!-- Evacuation Route Highlight -->
+      <path d="M 192 360 L 392 360 L 392 196" fill="none" stroke="#10B981" stroke-width="1.8" class="stream-slow" opacity="0.78"/>
+      <text x="184" y="339" class="mono" font-size="9" fill="#94A3B8" letter-spacing="0.8">ZONE C • DEEP EXTRACTION + EVAC ROUTE</text>
+
+      <!-- Telemetry Data Links to Right Edge (toward AI Pipeline) -->
+      <g fill="none" stroke-width="1.4">
+        <path d="M 122 216 L 122 178 L 538 178" stroke="#22D3EE" opacity="0.55" class="stream"/>
+        <path d="M 218 242 L 218 228 L 320 228 L 352 196 L 538 196" stroke="#22D3EE" opacity="0.45" class="stream-slow"/>
+        <path d="M 256 296 L 462 296 L 502 256 L 538 256" stroke="#A855F7" opacity="0.65" class="stream"/>
+        <path d="M 332 360 L 478 360 L 516 322 L 538 322" stroke="#F59E0B" opacity="0.58" class="stream-slow"/>
+      </g>
+
+      <!-- Sensor Nodes with Subtle Radar Pings -->
+      <!-- S-01 Open-Pit North -->
+      <g transform="translate(122,216)">
+        <circle r="7" fill="none" stroke="#22D3EE" stroke-width="1.2" class="ping"/>
+        <circle r="5" fill="#080D16" stroke="#22D3EE" stroke-width="1.8" filter="url(#mGlow)"/>
+        <circle r="2" fill="#22D3EE"/>
+        <text x="-14" y="-12" class="mono" font-size="9" fill="#67E8F9">S-01</text>
+      </g>
+
+      <!-- S-02 Open-Pit Floor -->
+      <g transform="translate(218,242)">
+        <circle r="7" fill="none" stroke="#22D3EE" stroke-width="1.2" class="ping ping-d1"/>
+        <circle r="5" fill="#080D16" stroke="#22D3EE" stroke-width="1.8" filter="url(#mGlow)"/>
+        <circle r="2" fill="#22D3EE"/>
+        <text x="-12" y="-12" class="mono" font-size="9" fill="#67E8F9">S-02</text>
+      </g>
+
+      <!-- S-03 Zone B Gas/Temp -->
+      <g transform="translate(256,296)">
+        <circle r="7" fill="none" stroke="#A855F7" stroke-width="1.2" class="ping ping-d2"/>
+        <circle r="5" fill="#080D16" stroke="#A855F7" stroke-width="1.8" filter="url(#mGlow)"/>
+        <circle r="2" fill="#C084FC"/>
+        <text x="-14" y="-16" class="mono" font-size="9" fill="#E9D5FF">S-03</text>
+      </g>
+
+      <!-- S-04 Zone B Ventilation -->
+      <g transform="translate(462,296)">
+        <circle r="7" fill="none" stroke="#10B981" stroke-width="1.2" class="ping"/>
+        <circle r="5" fill="#080D16" stroke="#10B981" stroke-width="1.8"/>
+        <circle r="2" fill="#10B981"/>
+        <text x="-14" y="-16" class="mono" font-size="9" fill="#6EE7B7">S-04</text>
+      </g>
+
+      <!-- S-05 Zone C Hazard Watch -->
+      <g transform="translate(332,360)">
+        <circle r="7" fill="none" stroke="#F59E0B" stroke-width="1.2" class="ping ping-d1"/>
+        <circle r="5" fill="#080D16" stroke="#F59E0B" stroke-width="1.8"/>
+        <circle r="2" fill="#FBBF24"/>
+        <text x="-14" y="-16" class="mono" font-size="9" fill="#FCD34D">S-05</text>
+      </g>
+
+      <!-- Legend Strip -->
+      <rect x="28" y="390" width="510" height="30" fill="#0A101B" fill-opacity="0.92"/>
+      <line x1="28" y1="390" x2="538" y2="390" stroke="#1E293B" stroke-width="0.9"/>
+      <g class="mono" font-size="9.5" fill="#94A3B8">
+        <circle cx="48" cy="405" r="3.5" fill="#22D3EE"/>
+        <text x="58" y="408">Surface Node</text>
+        <circle cx="152" cy="405" r="3.5" fill="#A855F7"/>
+        <text x="162" y="408">Gas / Env Node</text>
+        <circle cx="272" cy="405" r="3.5" fill="#F59E0B"/>
+        <text x="282" y="408">Hazard Watch</text>
+        <circle cx="384" cy="405" r="3.5" fill="#10B981"/>
+        <text x="394" y="408">Evac Path</text>
+      </g>
+    </g>
+
+    <!-- Connector Lines Panel 1 -> Panel 2 -->
+    <g fill="none" stroke-width="1.5">
+      <path d="M 538 178 L 560 178" stroke="#22D3EE" class="stream"/>
+      <path d="M 538 256 L 560 256" stroke="#A855F7" class="stream"/>
+      <path d="M 538 322 L 560 322" stroke="#F59E0B" class="stream-slow"/>
+    </g>
+
+    <!-- ============================================================ -->
+    <!-- PANEL 2: AI PIPELINE & SECURITY ARCHITECTURE                 -->
+    <!-- ============================================================ -->
+    <rect x="560" y="88" width="308" height="332" rx="12" fill="#0B111E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="560" y="88" width="308" height="34" rx="12" fill="#0F172A" fill-opacity="0.85"/>
+    <rect x="560" y="106" width="308" height="16" fill="#0F172A" fill-opacity="0.85"/>
+    <line x1="560" y1="122" x2="868" y2="122" stroke="#1E293B" stroke-width="1"/>
+    <text x="576" y="109" class="mono" font-size="11" font-weight="600" fill="#C084FC" letter-spacing="1.2">02 // AI &amp; BACKEND PIPELINE</text>
+
+    <!-- Vertical Spine -->
+    <line x1="714" y1="158" x2="714" y2="368" stroke="url(#pipeGrad)" stroke-width="1.8" stroke-dasharray="5 5" opacity="0.55"/>
+
+    <!-- Stage 1 -->
+    <g transform="translate(580,138)">
+      <rect width="268" height="44" rx="8" fill="#0D1526" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="44" rx="2" fill="#22D3EE"/>
+      <text x="16" y="19" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">SENSOR DATA PROCESSING</text>
+      <text x="16" y="34" class="ui" font-size="10" fill="#94A3B8">Ingestion • Zone Mapping • Preprocessing</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(580,198)">
+      <rect width="268" height="44" rx="8" fill="#0D1526" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="44" rx="2" fill="#06B6D4"/>
+      <text x="16" y="19" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">ML HAZARD PREDICTION</text>
+      <text x="16" y="34" class="ui" font-size="10" fill="#94A3B8">Classification • Anomaly &amp; Risk Scoring</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(580,258)">
+      <rect width="268" height="44" rx="8" fill="#0D1526" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="44" rx="2" fill="#A855F7"/>
+      <text x="16" y="19" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">RISK ASSESSMENT &amp; ALERTS</text>
+      <text x="16" y="34" class="ui" font-size="10" fill="#94A3B8">Safety Warnings • Worker Evac Support</text>
+    </g>
+
+    <!-- Stage 4: Auth & API Layer -->
+    <g transform="translate(580,320)">
+      <rect width="268" height="82" rx="8" fill="#0A101B" stroke="#334155" stroke-width="1"/>
+      <text x="14" y="20" class="mono" font-size="9.5" font-weight="600" fill="#67E8F9" letter-spacing="1">SECURITY &amp; ACCESS CONTROL</text>
+
+      <rect x="14" y="30" width="74" height="20" rx="5" fill="#22D3EE" fill-opacity="0.14" stroke="#22D3EE" stroke-opacity="0.4"/>
+      <text x="51" y="43.5" text-anchor="middle" class="mono" font-size="9" fill="#67E8F9">JWT AUTH</text>
+
+      <rect x="96" y="30" width="60" height="20" rx="5" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.4"/>
+      <text x="126" y="43.5" text-anchor="middle" class="mono" font-size="9" fill="#E9D5FF">RBAC</text>
+
+      <rect x="164" y="30" width="90" height="20" rx="5" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="209" y="43.5" text-anchor="middle" class="mono" font-size="9" fill="#6EE7B7">REST APIs</text>
+
+      <text x="14" y="69" class="ui" font-size="10" fill="#94A3B8">Roles: <tspan fill="#F8FAFC">Admin Console</tspan>  •  <tspan fill="#F8FAFC">Worker Safety View</tspan></text>
+    </g>
+
+    <!-- Connector Lines Panel 2 -> Panel 3 -->
+    <g fill="none" stroke-width="1.5">
+      <path d="M 868 220 L 890 220" stroke="#22D3EE" class="stream"/>
+      <path d="M 868 280 L 890 280" stroke="#A855F7" class="stream-slow"/>
+    </g>
+
+    <!-- ============================================================ -->
+    <!-- PANEL 3: ILLUSTRATIVE ANALYTICS & MONITORING PREVIEW         -->
+    <!-- ============================================================ -->
+    <rect x="890" y="88" width="282" height="332" rx="12" fill="#0B111E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="890" y="88" width="282" height="34" rx="12" fill="#0F172A" fill-opacity="0.85"/>
+    <rect x="890" y="106" width="282" height="16" fill="#0F172A" fill-opacity="0.85"/>
+    <line x1="890" y1="122" x2="1172" y2="122" stroke="#1E293B" stroke-width="1"/>
+    <text x="906" y="109" class="mono" font-size="11" font-weight="600" fill="#22D3EE" letter-spacing="1.2">03 // ANALYTICS UI</text>
+
+    <!-- Illustrative Waveform Module -->
+    <rect x="906" y="136" width="250" height="96" rx="8" fill="#070C16" stroke="#1E293B" stroke-width="1"/>
+    <text x="918" y="154" class="mono" font-size="9" fill="#94A3B8">TELEMETRY STREAM PREVIEW</text>
+    <text x="1144" y="154" text-anchor="end" class="mono" font-size="8.5" fill="#64748B">MOCK</text>
+
+    <!-- Mini Grid -->
+    <g stroke="#1E293B" stroke-width="0.6" opacity="0.6">
+      <line x1="918" y1="176" x2="1144" y2="176"/>
+      <line x1="918" y1="196" x2="1144" y2="196"/>
+      <line x1="918" y1="216" x2="1144" y2="216"/>
+    </g>
+    <!-- Waveform -->
+    <path d="M 918 206 L 944 202 L 964 188 L 982 204 L 1004 196 L 1022 170 L 1038 212 L 1058 190 L 1082 194 L 1102 180 L 1124 198 L 1144 190 L 1144 224 L 918 224 Z" fill="url(#waveFill)" class="wave-shift"/>
+    <path d="M 918 206 L 944 202 L 964 188 L 982 204 L 1004 196 L 1022 170 L 1038 212 L 1058 190 L 1082 194 L 1102 180 L 1124 198 L 1144 190" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#mGlow)"/>
+    <circle cx="1022" cy="170" r="3" fill="#A855F7" class="blink"/>
+
+    <!-- Zone Schematic Bars (No fabricated accuracy %) -->
+    <g transform="translate(906,246)">
+      <text x="0" y="10" class="mono" font-size="9" fill="#94A3B8" letter-spacing="0.8">MODULE COVERAGE (SCHEMATIC)</text>
+
+      <text x="0" y="34" class="mono" font-size="9.5" fill="#F8FAFC">Zone A • Open-Pit</text>
+      <text x="250" y="34" text-anchor="end" class="mono" font-size="8.5" fill="#22D3EE">MONITOR</text>
+      <rect x="0" y="40" width="250" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="40" width="168" height="7" rx="3.5" fill="url(#barCyan)"/>
+
+      <text x="0" y="68" class="mono" font-size="9.5" fill="#F8FAFC">Zone B • Underground</text>
+      <text x="250" y="68" text-anchor="end" class="mono" font-size="8.5" fill="#C084FC">ML MODEL</text>
+      <rect x="0" y="74" width="250" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="74" width="194" height="7" rx="3.5" fill="url(#barPurple)"/>
+
+      <text x="0" y="102" class="mono" font-size="9.5" fill="#F8FAFC">Zone C • Alert Rules</text>
+      <text x="250" y="102" text-anchor="end" class="mono" font-size="8.5" fill="#FBBF24">RISK WATCH</text>
+      <rect x="0" y="108" width="250" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="108" width="142" height="7" rx="3.5" fill="url(#barAmber)"/>
+    </g>
+
+    <!-- Disclaimer Note Inside UI Panel -->
+    <rect x="906" y="378" width="250" height="28" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+    <text x="1031" y="395" text-anchor="middle" class="mono" font-size="8.8" fill="#94A3B8">ILLUSTRATIVE UI — NOT LIVE TELEMETRY</text>
+
+    <!-- Bottom Architecture Bar -->
+    <rect x="6" y="432" width="1188" height="42" fill="#0B111E" fill-opacity="0.94"/>
+    <line x1="6" y1="432" x2="1194" y2="432" stroke="#1E293B" stroke-width="1"/>
+    <g class="mono" font-size="10.2" letter-spacing="1.2">
+      <text x="32" y="457" fill="#67E8F9">SCOPE: <tspan fill="#CBD5E1">OPEN-PIT &amp; UNDERGROUND</tspan></text>
+      <text x="600" y="457" text-anchor="middle" fill="#C084FC">FASTAPI  •  REACT  •  SCIKIT-LEARN  •  POSTGRESQL</text>
+      <text x="1168" y="457" text-anchor="end" fill="#94A3B8">STATUS: <tspan fill="#FBBF24">UNDER DEVELOPMENT</tspan></text>
+    </g>
+  </g>
+
+  <!-- Outer Gradient Border & Corners -->
+  <rect x="6" y="6" width="1188" height="468" rx="16" fill="none" stroke="url(#mBorder)" stroke-width="1.5" stroke-opacity="0.6"/>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M 18 36 L 18 18 L 36 18" stroke="#22D3EE"/>
+    <path d="M 1182 36 L 1182 18 L 1164 18" stroke="#A855F7"/>
+    <path d="M 18 444 L 18 462 L 36 462" stroke="#A855F7"/>
+    <path d="M 1182 444 L 1182 462 L 1164 462" stroke="#22D3EE"/>
+  </g>
+</svg>

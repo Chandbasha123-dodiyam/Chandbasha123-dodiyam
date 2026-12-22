@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="header-title header-desc">
+  <title id="header-title">Chandbasha Dodiyam — Data Science, AI &amp; Machine Learning</title>
+  <desc id="header-desc">Cyber AI developer portfolio header featuring futuristic circuit traces, neural network constellation, and animated cyan-purple gradient borders.</desc>
+
+  <defs>
+    <!-- Backgrounds -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050911"/>
+      <stop offset="48%" stop-color="#080D16"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="84%" cy="78%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#A855F7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#080D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Animated Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A855F7;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#06B6D4;#A855F7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A855F7;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Text / Accent Gradients -->
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#E2E8F0" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#A855F7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="subGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="titleGlowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filters -->
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textGlow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="techGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.65" opacity="0.55"/>
+      <circle cx="0" cy="0" r="1" fill="#22D3EE" opacity="0.22"/>
+    </pattern>
+
+    <!-- Radial fade mask for background grid -->
+    <radialGradient id="maskGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="340" fill="url(#maskGrad)"/>
+    </mask>
+
+    <!-- Clip Path -->
+    <clipPath id="cardClip">
+      <rect x="6" y="6" width="1188" height="328" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title-font {
+      font-family: 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, Roboto, sans-serif;
+    }
+    .mono-font {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+    }
+    .trace-pulse {
+      stroke-dasharray: 42 220;
+      animation: pulseFlow 5.5s linear infinite;
+    }
+    .trace-pulse-alt {
+      stroke-dasharray: 34 260;
+      animation: pulseFlow 7s linear infinite;
+      animation-delay: -2.4s;
+    }
+    .trace-pulse-rev {
+      stroke-dasharray: 38 240;
+      animation: pulseFlowRev 6.4s linear infinite;
+      animation-delay: -1.5s;
+    }
+    .node-breathe {
+      animation: breathe 3.6s ease-in-out infinite;
+    }
+    .node-breathe-slow {
+      animation: breathe 5s ease-in-out infinite;
+      animation-delay: -1.8s;
+    }
+    .border-sweep {
+      stroke-dasharray: 220 2780;
+      animation: sweepBorder 9s linear infinite;
+    }
+    .scan-rail {
+      animation: railSlide 6s ease-in-out infinite;
+    }
+    @keyframes pulseFlow {
+      from { stroke-dashoffset: 262; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseFlowRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 278; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes sweepBorder {
+      from { stroke-dashoffset: 3000; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes railSlide {
+      0%, 100% { transform: translateX(-280px); opacity: 0; }
+      20%, 80% { opacity: 0.85; }
+      50% { transform: translateX(280px); opacity: 0.95; }
+    }
+  </style>
+
+  <!-- Main Card Base -->
+  <g clip-path="url(#cardClip)">
+    <rect x="6" y="6" width="1188" height="328" rx="18" fill="url(#bgGrad)"/>
+    <rect x="6" y="6" width="1188" height="328" fill="url(#glowCyan)"/>
+    <rect x="6" y="6" width="1188" height="328" fill="url(#glowPurple)"/>
+    <rect x="6" y="6" width="1188" height="328" fill="url(#glowCenter)"/>
+    <rect x="6" y="6" width="1188" height="328" fill="url(#techGrid)" mask="url(#gridMask)"/>
+
+    <!-- Left Circuit Board Pattern -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <!-- Base PCB Traces -->
+      <path d="M 0 72 L 96 72 L 128 104 L 210 104" stroke="#1E293B" stroke-width="1.8"/>
+      <path d="M 0 116 L 68 116 L 96 144 L 182 144 L 204 166 L 265 166" stroke="#1E293B" stroke-width="1.5"/>
+      <path d="M 0 218 L 88 218 L 118 188 L 194 188" stroke="#1E293B" stroke-width="1.5"/>
+      <path d="M 0 262 L 130 262 L 166 226 L 245 226 L 268 203" stroke="#1E293B" stroke-width="1.8"/>
+      <path d="M 52 334 L 52 292 L 82 262" stroke="#1E293B" stroke-width="1.2"/>
+      <path d="M 150 6 L 150 56 L 178 84 L 244 84" stroke="#1E293B" stroke-width="1.2"/>
+
+      <!-- Animated Cyan Signal Pulses -->
+      <path d="M 0 72 L 96 72 L 128 104 L 210 104" stroke="#22D3EE" stroke-width="1.9" class="trace-pulse" filter="url(#softGlow)"/>
+      <path d="M 0 116 L 68 116 L 96 144 L 182 144 L 204 166 L 265 166" stroke="#67E8F9" stroke-width="1.5" class="trace-pulse-alt"/>
+      <path d="M 0 262 L 130 262 L 166 226 L 245 226 L 268 203" stroke="#A855F7" stroke-width="1.8" class="trace-pulse" filter="url(#softGlow)"/>
+
+      <!-- Circuit Pads -->
+      <circle cx="210" cy="104" r="4" fill="#080D16" stroke="#22D3EE" stroke-width="1.6"/>
+      <circle cx="210" cy="104" r="1.6" fill="#22D3EE" class="node-breathe"/>
+      <circle cx="265" cy="166" r="3.5" fill="#080D16" stroke="#22D3EE" stroke-width="1.4"/>
+      <circle cx="194" cy="188" r="3.5" fill="#080D16" stroke="#A855F7" stroke-width="1.4"/>
+      <circle cx="268" cy="203" r="4" fill="#080D16" stroke="#A855F7" stroke-width="1.6"/>
+      <circle cx="268" cy="203" r="1.6" fill="#A855F7" class="node-breathe-slow"/>
+      <circle cx="244" cy="84" r="3" fill="#080D16" stroke="#22D3EE" stroke-width="1.2" opacity="0.7"/>
+      <circle cx="96" cy="72" r="2.2" fill="#22D3EE" opacity="0.6"/>
+      <circle cx="130" cy="262" r="2.2" fill="#A855F7" opacity="0.6"/>
+    </g>
+
+    <!-- Right Neural Network Constellation -->
+    <g opacity="0.9">
+      <!-- Connections Layer 1 -> Layer 2 -->
+      <g stroke="#22D3EE" stroke-width="1" opacity="0.22">
+        <line x1="940" y1="86" x2="1015" y2="112"/>
+        <line x1="940" y1="86" x2="1015" y2="172"/>
+        <line x1="940" y1="168" x2="1015" y2="112"/>
+        <line x1="940" y1="168" x2="1015" y2="172"/>
+        <line x1="940" y1="168" x2="1015" y2="232"/>
+        <line x1="940" y1="250" x2="1015" y2="172"/>
+        <line x1="940" y1="250" x2="1015" y2="232"/>
+      </g>
+      <!-- Connections Layer 2 -> Layer 3 -->
+      <g stroke="#A855F7" stroke-width="1" opacity="0.26">
+        <line x1="1015" y1="112" x2="1095" y2="96"/>
+        <line x1="1015" y1="112" x2="1095" y2="172"/>
+        <line x1="1015" y1="172" x2="1095" y2="96"/>
+        <line x1="1015" y1="172" x2="1095" y2="172"/>
+        <line x1="1015" y1="172" x2="1095" y2="248"/>
+        <line x1="1015" y1="232" x2="1095" y2="172"/>
+        <line x1="1015" y1="232" x2="1095" y2="248"/>
+      </g>
+      <!-- Output Traces -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M 1095 96 L 1142 96 L 1168 70 L 1200 70" stroke="#1E293B" stroke-width="1.5"/>
+        <path d="M 1095 172 L 1200 172" stroke="#1E293B" stroke-width="1.5"/>
+        <path d="M 1095 248 L 1144 248 L 1170 274 L 1200 274" stroke="#1E293B" stroke-width="1.5"/>
+        <path d="M 1095 96 L 1142 96 L 1168 70 L 1200 70" stroke="#A855F7" stroke-width="1.6" class="trace-pulse-rev" filter="url(#softGlow)"/>
+        <path d="M 1095 172 L 1200 172" stroke="#22D3EE" stroke-width="1.6" class="trace-pulse"/>
+        <path d="M 1095 248 L 1144 248 L 1170 274 L 1200 274" stroke="#22D3EE" stroke-width="1.5" class="trace-pulse-alt"/>
+      </g>
+
+      <!-- Active Synaptic Pulse Line -->
+      <line x1="940" y1="168" x2="1015" y2="112" stroke="#22D3EE" stroke-width="1.4" opacity="0.65" class="trace-pulse"/>
+      <line x1="1015" y1="112" x2="1095" y2="172" stroke="#A855F7" stroke-width="1.4" opacity="0.65" class="trace-pulse-rev"/>
+
+      <!-- Nodes Layer 1 -->
+      <g filter="url(#softGlow)">
+        <circle cx="940" cy="86" r="5" fill="#080D16" stroke="#22D3EE" stroke-width="1.6"/>
+        <circle cx="940" cy="86" r="2" fill="#22D3EE" class="node-breathe"/>
+        <circle cx="940" cy="168" r="6" fill="#080D16" stroke="#22D3EE" stroke-width="1.8"/>
+        <circle cx="940" cy="168" r="2.4" fill="#67E8F9" class="node-breathe-slow"/>
+        <circle cx="940" cy="250" r="5" fill="#080D16" stroke="#22D3EE" stroke-width="1.6"/>
+        <circle cx="940" cy="250" r="2" fill="#22D3EE" class="node-breathe"/>
+      </g>
+      <!-- Nodes Layer 2 -->
+      <g filter="url(#softGlow)">
+        <circle cx="1015" cy="112" r="5.5" fill="#080D16" stroke="#A855F7" stroke-width="1.7"/>
+        <circle cx="1015" cy="112" r="2.2" fill="#C084FC" class="node-breathe-slow"/>
+        <circle cx="1015" cy="172" r="6.5" fill="#080D16" stroke="#22D3EE" stroke-width="1.8"/>
+        <circle cx="1015" cy="172" r="2.6" fill="#22D3EE" class="node-breathe"/>
+        <circle cx="1015" cy="232" r="5.5" fill="#080D16" stroke="#A855F7" stroke-width="1.7"/>
+        <circle cx="1015" cy="232" r="2.2" fill="#C084FC" class="node-breathe"/>
+      </g>
+      <!-- Nodes Layer 3 -->
+      <g filter="url(#softGlow)">
+        <circle cx="1095" cy="96" r="5" fill="#080D16" stroke="#A855F7" stroke-width="1.6"/>
+        <circle cx="1095" cy="96" r="2" fill="#A855F7" class="node-breathe"/>
+        <circle cx="1095" cy="172" r="5.5" fill="#080D16" stroke="#22D3EE" stroke-width="1.7"/>
+        <circle cx="1095" cy="172" r="2.2" fill="#22D3EE" class="node-breathe-slow"/>
+        <circle cx="1095" cy="248" r="5" fill="#080D16" stroke="#A855F7" stroke-width="1.6"/>
+        <circle cx="1095" cy="248" r="2" fill="#A855F7" class="node-breathe"/>
+      </g>
+    </g>
+
+    <!-- Subtle Top & Bottom Scanning Highlight Rails -->
+    <rect x="380" y="6" width="440" height="2" fill="url(#scanGrad)" class="scan-rail"/>
+    <rect x="380" y="332" width="440" height="2" fill="url(#scanGrad)" class="scan-rail" style="animation-delay:-3s;"/>
+
+    <!-- Subtle Top HUD Meta Bar -->
+    <g class="mono-font" font-size="11" letter-spacing="1.6">
+      <circle cx="38" cy="34" r="3.5" fill="#22D3EE" class="node-breathe"/>
+      <text x="50" y="38" fill="#94A3B8">PROFILE // <tspan fill="#22D3EE">CHANDBASHA123-DODIYAM</tspan></text>
+      <text x="1162" y="38" text-anchor="end" fill="#64748B">AP, INDIA  •  B.TECH FINAL YEAR</text>
+    </g>
+
+    <!-- Focal Center Typography -->
+    <g text-anchor="middle">
+      <!-- Eyebrow Pill -->
+      <rect x="408" y="68" width="384" height="28" rx="14" fill="url(#pillBg)" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="600" y="86.5" class="mono-font" font-size="11.5" font-weight="600" fill="#67E8F9" letter-spacing="2.2">DATA SCIENCE  |  AI  |  MACHINE LEARNING</text>
+
+      <!-- Subtle Ambient Glow Behind Main Name -->
+      <text x="600" y="160" class="title-font" font-size="56" font-weight="800" letter-spacing="4.5" fill="url(#titleGlowGrad)" opacity="0.22" filter="url(#textGlow)">CHANDBASHA DODIYAM</text>
+
+      <!-- Crisp Primary Display Name -->
+      <text x="600" y="160" class="title-font" font-size="56" font-weight="800" letter-spacing="4.5" fill="#F8FAFC">CHANDBASHA DODIYAM</text>
+
+      <!-- Divider Line + Core Node -->
+      <line x1="330" y1="184" x2="870" y2="184" stroke="url(#accentLine)" stroke-width="1.8"/>
+      <circle cx="600" cy="184" r="4" fill="#080D16" stroke="#22D3EE" stroke-width="1.8" filter="url(#softGlow)"/>
+      <circle cx="600" cy="184" r="1.5" fill="#F8FAFC"/>
+
+      <!-- Engineering Intelligence Subtitle -->
+      <text x="600" y="218" class="title-font" font-size="21" font-weight="700" letter-spacing="5.5" fill="url(#subGrad)">ENGINEERING INTELLIGENCE</text>
+
+      <!-- Tagline -->
+      <text x="600" y="250" class="title-font" font-size="16" font-weight="400" letter-spacing="1.2" fill="#CBD5E1">Transforming Data Into Intelligence</text>
+
+      <!-- Bottom Micro Chips -->
+      <g class="mono-font" font-size="11" letter-spacing="1">
+        <rect x="318" y="278" width="188" height="24" rx="6" fill="#0D1117" fill-opacity="0.88" stroke="#1E293B" stroke-width="1"/>
+        <text x="412" y="294" fill="#94A3B8">CSE – DATA SCIENCE</text>
+
+        <rect x="520" y="278" width="160" height="24" rx="6" fill="#0D1117" fill-opacity="0.88" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+        <text x="600" y="294" fill="#67E8F9">FLAGSHIP: MINERVA</text>
+
+        <rect x="694" y="278" width="188" height="24" rx="6" fill="#0D1117" fill-opacity="0.88" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1"/>
+        <text x="788" y="294" fill="#C084FC">RGM CET, NANDYAL</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Gradient Border -->
+  <rect x="6" y="6" width="1188" height="328" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.6" stroke-opacity="0.65"/>
+
+  <!-- Subtle Moving Perimeter Highlight -->
+  <rect x="6" y="6" width="1188" height="328" rx="18" fill="none" stroke="#67E8F9" stroke-width="2" class="border-sweep" opacity="0.7" filter="url(#softGlow)"/>
+
+  <!-- Precision Corner HUD Brackets -->
+  <g fill="none" stroke-width="2.2" stroke-linecap="round">
+    <path d="M 18 40 L 18 18 L 40 18" stroke="#22D3EE"/>
+    <path d="M 1182 40 L 1182 18 L 1160 18" stroke="#A855F7"/>
+    <path d="M 18 300 L 18 322 L 40 322" stroke="#A855F7"/>
+    <path d="M 1182 300 L 1182 322 L 1160 322" stroke="#22D3EE"/>
+  </g>
+</svg>
